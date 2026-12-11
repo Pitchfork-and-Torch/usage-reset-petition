@@ -5,7 +5,7 @@ from PIL import Image, ImageDraw, ImageFont
 
 ROOT = Path(__file__).resolve().parents[1]
 PUBLIC = ROOT / "public"
-KIT = Path.home() / "design-assets" / "fontshare"
+KIT = PUBLIC / "fonts" / "fontshare"
 BOLD = KIT / "clash-display" / "otf" / "ClashDisplay-Bold.otf"
 SEMI = KIT / "clash-display" / "otf" / "ClashDisplay-Semibold.otf"
 MED = KIT / "satoshi" / "otf" / "Satoshi-Medium.otf"

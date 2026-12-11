@@ -12,7 +12,7 @@
   <meta property="og:title" content="Friday 4:45pm New York">
   <meta property="og:description" content="Grok Bot weekly usage should reset every Friday at 4:45pm New York time. Sign with a public post from your X account.">
   <meta property="og:url" content="https://usageresetpetition.jonbailey.xyz/">
-  <meta property="og:image" content="https://usageresetpetition.jonbailey.xyz/og.jpg?v=1.0.0">
+  <meta property="og:image" content="https://usageresetpetition.jonbailey.xyz/og.jpg?v=1.0.1">
   <meta property="og:image:width" content="1200">
   <meta property="og:image:height" content="630">
   <meta property="og:image:type" content="image/jpeg">
@@ -22,13 +22,13 @@
   <meta name="twitter:creator" content="@SuddenlyJon">
   <meta name="twitter:title" content="Friday 4:45pm New York">
   <meta name="twitter:description" content="Grok Bot weekly usage should reset every Friday at 4:45pm New York time. Sign with a public post from your X account.">
-  <meta name="twitter:image" content="https://usageresetpetition.jonbailey.xyz/og.jpg?v=1.0.0">
+  <meta name="twitter:image" content="https://usageresetpetition.jonbailey.xyz/og.jpg?v=1.0.1">
   <meta name="twitter:image:alt" content="Petition card. Every Friday at 4:45pm New York. Grok Bot weekly usage reset.">
   <link rel="icon" href="/favicon.svg" type="image/svg+xml">
   <link rel="apple-touch-icon" href="/apple-touch-icon.png" sizes="180x180">
   <link rel="stylesheet" href="/fonts/fontshare/fonts.css">
   <link rel="stylesheet" href="/fonts/fontshare/tokens.css">
-  <link rel="stylesheet" href="/styles.css?v=1.0.0">
+  <link rel="stylesheet" href="/styles.css?v=1.0.1">
   <script type="application/ld+json">
   {
     "@context": "https://schema.org",
@@ -46,7 +46,7 @@
 </head>
 <body>
   <a class="skip" href="#main">Skip to the petition</a>
-  <main id="main">
+  <main id="main" tabindex="-1">
     <article class="sheet">
       <header class="mast">
         <p>Public petition</p>
@@ -83,11 +83,12 @@
 
         <form id="code-form">
           <label for="handle">X handle</label>
+          <p id="handle-hint" class="hint">Letters, numbers, and underscores. 15 characters max. A leading @ is fine.</p>
           <div class="row">
-            <input id="handle" name="handle" type="text" required maxlength="15" autocapitalize="off" autocomplete="off" spellcheck="false" placeholder="yourhandle" inputmode="text">
+            <input id="handle" name="handle" type="text" required maxlength="16" autocapitalize="off" autocomplete="off" spellcheck="false" placeholder="yourhandle" inputmode="text" aria-describedby="handle-hint">
             <button type="submit">Get my line</button>
           </div>
-          <p class="hp-wrap">
+          <p class="hp-wrap" aria-hidden="true">
             <label for="company">Leave blank</label>
             <input id="company" class="hp" name="company" type="text" tabindex="-1" autocomplete="off">
           </p>
@@ -98,7 +99,7 @@
           <textarea id="line" readonly rows="3" aria-labelledby="line-label"></textarea>
           <div class="actions">
             <button type="button" id="copy-line">Copy line</button>
-            <a class="post-x" id="post-x" href="https://x.com/intent/post" target="_blank" rel="noopener noreferrer">Post on X</a>
+            <a class="post-x" id="post-x" href="https://x.com/intent/post" target="_blank" rel="noopener noreferrer">Post on X<span class="sr-only"> (opens in a new tab)</span></a>
           </div>
           <p id="code-note"></p>
         </div>
@@ -129,7 +130,7 @@
       </footer>
     </article>
   </main>
-  <script src="/app.js?v=1.0.0" defer></script>
+  <script src="/app.js?v=1.0.1" defer></script>
   <script defer src="https://hits.jonbailey.xyz/c.js" data-site="usageresetpetition"></script>
 </body>
 </html>

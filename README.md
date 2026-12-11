@@ -4,7 +4,7 @@ Public petition page. Grok Bot weekly usage should reset every Friday at 4:45pm 
 
 Not an xAI product. A name on the list does not change the product.
 
-Live: https://usageresetpetition.jonbailey.xyz/
+Homepage: https://usageresetpetition.jonbailey.xyz/
 
 ## How a signature works
 
@@ -17,6 +17,18 @@ Live: https://usageresetpetition.jonbailey.xyz/
 Someone else cannot add your handle. An older reply that does not contain your code does not count. Posts that ask for Wednesday, Saturday, or a daily limit do not count.
 
 The public ledger is `GET /api/ledger`.
+
+## Check the rules
+
+Nothing to install. The page is the files in `public/`. `src/worker.js` checks signatures.
+
+From this folder:
+
+```powershell
+node scripts/test-qualify.mjs
+```
+
+The check reads public posts, so it needs a network connection.
 
 ## Deploy
 

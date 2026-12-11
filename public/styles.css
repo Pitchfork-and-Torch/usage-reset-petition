@@ -35,6 +35,22 @@ body {
   transform: none;
 }
 
+#main:focus {
+  outline: none;
+}
+
+.sr-only {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  padding: 0;
+  margin: -1px;
+  overflow: hidden;
+  clip: rect(0, 0, 0, 0);
+  white-space: nowrap;
+  border: 0;
+}
+
 .sheet {
   width: min(40rem, calc(100% - 1.5rem));
   margin: 2rem auto 3rem;
@@ -43,10 +59,12 @@ body {
   border: 1px solid var(--ink);
   box-shadow: 6px 6px 0 var(--ink);
   padding: clamp(1.25rem, 4vw, 2.4rem);
+  overflow-wrap: break-word;
 }
 
 .mast {
   display: flex;
+  flex-wrap: wrap;
   justify-content: space-between;
   gap: 1rem;
   margin: 0 0 1.75rem;
@@ -159,6 +177,12 @@ label {
   font-weight: 700;
   letter-spacing: 0.08em;
   text-transform: uppercase;
+}
+
+.hint {
+  margin: -0.15rem 0 0.45rem;
+  color: var(--muted);
+  font-size: 0.95rem;
 }
 
 .row {
